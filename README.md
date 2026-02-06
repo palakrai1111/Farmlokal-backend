@@ -73,13 +73,17 @@ node src/app.js
 Server runs on:
 http://localhost:3000
 
+
 ## Deployment 
 
 The backend is deployed on Render.
 
 The deployed URL is included below.
 Deployed URL: 
-https://<your-render-url>
+https://farmlokal-backend-epdn.onrender.com
+
+Note: MySQL is hosted on Railway and accessed via public proxy; Redis is hosted on Upstash with TLS.
+
 
 
 ## Design Notes 
